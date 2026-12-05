@@ -11,6 +11,7 @@ import {
     returnSubmittedResponsesStateVariableDefinitions,
     submitScoredComponentResponses,
 } from "../utils/answer";
+import { permutationAtIndex, shufflesOrder } from "../utils/permutations";
 
 /**
  * Compute the credit for an arrangement of blocks.
@@ -26,37 +27,6 @@ export function calculateParsonsCredit({ solutionIndices, correctOrder }) {
         return 0;
     }
     return solutionIndices.every((v, i) => v === correctOrder[i]) ? 1 : 0;
-}
-
-/**
- * Whether a parsons shuffles its blocks: the `shuffleOrder` primitive, which
- * unlike `<choiceInput>`'s defaults to true when absent.
- */
-function shufflesOrder(serializedComponent) {
-    const primitive = serializedComponent.attributes?.shuffleOrder?.primitive;
-    return primitive === undefined ? true : Boolean(primitive.value);
-}
-
-/**
- * The `index`-th permutation of `values`, counting from 1, computed directly
- * from the index rather than by enumerating every permutation before it:
- * there are n! of them, and a parsons shuffles by default.
- */
-function permutationAtIndex(values, index) {
-    const remaining = [...values];
-    const factorials = [1];
-    for (let i = 1; i <= remaining.length; i++) {
-        factorials[i] = factorials[i - 1] * i;
-    }
-
-    const permutation = [];
-    let k = index - 1;
-    for (let n = remaining.length; n > 0; n--) {
-        const pick = Math.floor(k / factorials[n - 1]);
-        k -= pick * factorials[n - 1];
-        permutation.push(remaining.splice(pick, 1)[0]);
-    }
-    return permutation;
 }
 
 export default class Parsons extends BlockScoredComponent {

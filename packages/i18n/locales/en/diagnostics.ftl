@@ -485,6 +485,16 @@ parsons-no-blocks = A `<parsons>` has no `<block>` children, so there is nothing
 
 parsons-all-distractors = Every `<block>` in the `<parsons>` is a distractor, so the only correct solution is to leave them all unused.
 
+matching-no-premises = A `<matching>` has no `<premise>` children, so there is nothing for the reader to match.
+
+matching-no-responses = A `<matching>` has no `<response>` children, so there is nothing to match the premises to.
+
+matching-reference-not-response = The `matches` attribute of a `<premise>` refers to something that is not a `<response>` of the same `<matching>`; that reference is ignored.
+
+matching-premise-multiple-matches = A `<premise>` has more than one correct `<response>`, but the `<matching>` does not have `allowMultipleMatches`, so the reader can match it to only one; only its first correct response is kept.
+
+matching-group-multiple-responses = A `<match>` has more than one `<response>`; only the first is the match for its premises, and the rest are distractors.
+
 ## Attribute values
 
 # $values is a list of the values that were rejected, each already in

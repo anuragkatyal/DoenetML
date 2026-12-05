@@ -184,6 +184,11 @@ import Pretzel from "./components/Pretzel";
 import PretzelArranger from "./components/PretzelArranger";
 import Parsons from "./components/Parsons";
 import Block from "./components/Block";
+import Matching from "./components/Matching";
+import MatchingItem from "./components/MatchingItem";
+import Premise from "./components/Premise";
+import Response from "./components/Response";
+import Match from "./components/Match";
 import Cascade from "./components/Cascade";
 import DynamicChildren from "./components/DynamicChildren";
 import ShortDescription from "./components/ShortDescription";
@@ -398,6 +403,11 @@ const componentTypeArray = [
     PretzelArranger,
     Parsons,
     Block,
+    Matching,
+    MatchingItem,
+    Premise,
+    Response,
+    Match,
     Cascade,
     DynamicChildren,
     ShortDescription,

@@ -256,6 +256,11 @@ export const DIAGNOSTIC_CODES = {
     "doenet-w0163": "reference-index-not-a-number",
     "doenet-w0164": "parsons-no-blocks",
     "doenet-w0165": "parsons-all-distractors",
+    "doenet-w0166": "matching-no-premises",
+    "doenet-w0167": "matching-no-responses",
+    "doenet-w0168": "matching-reference-not-response",
+    "doenet-w0169": "matching-premise-multiple-matches",
+    "doenet-w0170": "matching-group-multiple-responses",
 
     "doenet-e0001": "pretzel-circuit-first-problem-distractor",
     "doenet-e0002": "component-type-invalid",

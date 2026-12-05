@@ -63,6 +63,21 @@ export type MessageKey =
     | "parsons-moved-to-solution"
     | "parsons-moved-within-solution"
     | "parsons-moved-to-unused"
+    | "matching-default-name"
+    | "matching-match-select-label"
+    | "matching-match-group-label"
+    | "matching-not-matched"
+    | "matching-option"
+    | "matching-matched-to"
+    | "matching-choose-matches"
+    | "matching-remove"
+    | "matching-reset"
+    | "matching-instructions"
+    | "matching-instructions-multiple"
+    | "matching-announce-matched"
+    | "matching-announce-unmatched"
+    | "matching-announce-reset"
+    | "matching-drop-here"
     | "summary-statistics-caption"
     | "math-input-preview-region"
     | "math-input-preview"
@@ -145,6 +160,8 @@ export type MessageKey =
     | "answer-submit-label-no-correctness"
     | "parsons-solution-label"
     | "parsons-unused-label"
+    | "matching-premises-label"
+    | "matching-responses-label"
     | "section-name.activity"
     | "section-name.aside"
     | "section-name.cascade"
@@ -435,6 +452,11 @@ export type MessageKey =
     | "pretzel-circuit-first-problem-distractor"
     | "parsons-no-blocks"
     | "parsons-all-distractors"
+    | "matching-no-premises"
+    | "matching-no-responses"
+    | "matching-reference-not-response"
+    | "matching-premise-multiple-matches"
+    | "matching-group-multiple-responses"
     | "attribute-invalid-values"
     | "attribute-must-be-references"
     | "math-input-invalid-function-names"
@@ -710,6 +732,21 @@ export const MESSAGE_KEYS: readonly MessageKey[] = [
     "parsons-moved-to-solution",
     "parsons-moved-within-solution",
     "parsons-moved-to-unused",
+    "matching-default-name",
+    "matching-match-select-label",
+    "matching-match-group-label",
+    "matching-not-matched",
+    "matching-option",
+    "matching-matched-to",
+    "matching-choose-matches",
+    "matching-remove",
+    "matching-reset",
+    "matching-instructions",
+    "matching-instructions-multiple",
+    "matching-announce-matched",
+    "matching-announce-unmatched",
+    "matching-announce-reset",
+    "matching-drop-here",
     "summary-statistics-caption",
     "math-input-preview-region",
     "math-input-preview",
@@ -792,6 +829,8 @@ export const MESSAGE_KEYS: readonly MessageKey[] = [
     "answer-submit-label-no-correctness",
     "parsons-solution-label",
     "parsons-unused-label",
+    "matching-premises-label",
+    "matching-responses-label",
     "section-name.activity",
     "section-name.aside",
     "section-name.cascade",
@@ -1082,6 +1121,11 @@ export const MESSAGE_KEYS: readonly MessageKey[] = [
     "pretzel-circuit-first-problem-distractor",
     "parsons-no-blocks",
     "parsons-all-distractors",
+    "matching-no-premises",
+    "matching-no-responses",
+    "matching-reference-not-response",
+    "matching-premise-multiple-matches",
+    "matching-group-multiple-responses",
     "attribute-invalid-values",
     "attribute-must-be-references",
     "math-input-invalid-function-names",
