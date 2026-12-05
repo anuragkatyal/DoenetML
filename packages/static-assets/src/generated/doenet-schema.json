@@ -135370,7 +135370,7 @@
             "top": true,
             "acceptsStringChildren": false,
             "takesIndex": false,
-            "docsSlug": null,
+            "docsSlug": "matching",
             "summary": "A matching problem: the reader matches each `<premise>` to one or more `<response>`s, some of which may be distractors",
             "layoutCategory": "block"
         },
@@ -135770,7 +135770,7 @@
             "top": false,
             "acceptsStringChildren": true,
             "takesIndex": false,
-            "docsSlug": null,
+            "docsSlug": "matching",
             "summary": "An item of a `<matching>` problem that the reader matches to one or more `<response>`s",
             "layoutCategory": "block"
         },
@@ -136164,7 +136164,7 @@
             "top": false,
             "acceptsStringChildren": true,
             "takesIndex": false,
-            "docsSlug": null,
+            "docsSlug": "matching",
             "summary": "An item of a `<matching>` problem that `<premise>`s are matched to; one that matches no premise is a distractor",
             "layoutCategory": "block"
         },
@@ -136186,6 +136186,7 @@
             ],
             "childBuckets": "222222222200",
             "abstractAncestors": [
+                "_composite",
                 "_base"
             ],
             "attributes": [
@@ -136242,13 +136243,7 @@
                 },
                 {
                     "name": "isResponse",
-                    "description": "Whether this component is treated as a response for the purposes of assessment.",
-                    "defaultValue": false,
-                    "values": [
-                        "true",
-                        "false"
-                    ],
-                    "type": "boolean"
+                    "description": "Whether this group's children should be treated as responses for assessment."
                 },
                 {
                     "name": "extend",
@@ -136259,6 +136254,36 @@
                     "name": "copy",
                     "description": "Create an independent copy of another component by reference. Enter a references a `$name`.",
                     "type": "reference"
+                },
+                {
+                    "name": "rendered",
+                    "description": "Whether the group's children are rendered.",
+                    "defaultValue": true,
+                    "values": [
+                        "true",
+                        "false"
+                    ],
+                    "type": "boolean"
+                },
+                {
+                    "name": "createComponentOfType",
+                    "description": "Component type to wrap each child as when expanding the group.",
+                    "type": "text"
+                },
+                {
+                    "name": "numComponents",
+                    "description": "Number of components to create when expanding (used with createComponentOfType).",
+                    "type": "number"
+                },
+                {
+                    "name": "asList",
+                    "description": "Whether to render the group's children separated by commas (true) or with no separator (false).",
+                    "defaultValue": false,
+                    "values": [
+                        "true",
+                        "false"
+                    ],
+                    "type": "boolean"
                 }
             ],
             "properties": [
@@ -136277,35 +136302,11 @@
                     "fromAttribute": true
                 },
                 {
-                    "name": "isResponse",
+                    "name": "rendered",
                     "type": "boolean",
                     "isArray": false,
-                    "description": "Whether this component is treated as a response for the purposes of assessment.",
+                    "description": "Whether the group's children are rendered.",
                     "fromAttribute": true
-                },
-                {
-                    "name": "hidden",
-                    "type": "boolean",
-                    "isArray": false,
-                    "description": "Whether this component is hidden from the rendered output."
-                },
-                {
-                    "name": "disabled",
-                    "type": "boolean",
-                    "isArray": false,
-                    "description": "Whether this component is disabled and cannot be interacted with."
-                },
-                {
-                    "name": "fixed",
-                    "type": "boolean",
-                    "isArray": false,
-                    "description": "Whether this component's value is fixed and cannot be modified."
-                },
-                {
-                    "name": "fixLocation",
-                    "type": "boolean",
-                    "isArray": false,
-                    "description": "Whether this component's location is fixed (preventing it from being moved while still allowing other modifications)."
                 },
                 {
                     "name": "doenetML",
@@ -136317,7 +136318,7 @@
             "top": false,
             "acceptsStringChildren": false,
             "takesIndex": false,
-            "docsSlug": null,
+            "docsSlug": "matching",
             "summary": "Groups `<premise>`s with the `<response>` they correctly match, inside a `<matching>`",
             "layoutCategory": "other"
         },
